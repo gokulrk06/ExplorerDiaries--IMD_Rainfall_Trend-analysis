@@ -66,5 +66,4 @@ The repository includes
 - Pixel-wise Mann–Kendall Z-value maps
 - Pixel-wise Sen's slope maps
 - Monthly trend tables
-- Publication-quality figures
 
